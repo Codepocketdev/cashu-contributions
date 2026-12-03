@@ -4,7 +4,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | | Count |
 |---|---|
-| PRs reviewed or commented on | 43 |
+| PRs reviewed or commented on | 44 |
 | Of those, merged | 26 |
 | PRs authored | 12 |
 | Authored PRs merged | 2 |
@@ -14,6 +14,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | PR | Repo | Author | Status |
 |---|---|---|---|
+| [#3071](https://github.com/cashubtc/cdk/pull/3071) feat(ffi): edit parsed NUT-18 payment requests | cdk | @bansalayush247 | open |
 | [#3070](https://github.com/cashubtc/cdk/pull/3070) feat(ffi)!: support custom and BOLT12 subscription updates | cdk | @bansalayush247 | open |
 | [#3002](https://github.com/cashubtc/cdk/pull/3002) feat(mint): advertise the NUT-06 demo flag and method network | cdk | @robwoodgate | open |
 | [#2995](https://github.com/cashubtc/cdk/pull/2995) [Backport v0.18.x] fix(cashu): reject duplicate spending condition tags | cdk | @cdk-bot | merged |
