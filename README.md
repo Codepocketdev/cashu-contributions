@@ -4,7 +4,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | | Count |
 |---|---|
-| PRs reviewed or commented on | 45 |
+| PRs reviewed or commented on | 46 |
 | Of those, merged | 27 |
 | PRs authored | 12 |
 | Authored PRs merged | 2 |
@@ -14,6 +14,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | PR | Repo | Author | Status |
 |---|---|---|---|
+| [#3088](https://github.com/cashubtc/cdk/pull/3088) fix(cashu): reject duplicate NUT-26 transport targets | cdk | @Muneerali199 | open |
 | [#3074](https://github.com/cashubtc/cdk/pull/3074) [Backport v0.18.x] fix(wallet): keep stored proof state when restoring | cdk | @thesimplekid | merged |
 | [#3071](https://github.com/cashubtc/cdk/pull/3071) feat(ffi): edit parsed NUT-18 payment requests | cdk | @bansalayush247 | open |
 | [#3070](https://github.com/cashubtc/cdk/pull/3070) feat(ffi)!: support custom and BOLT12 subscription updates | cdk | @bansalayush247 | open |
