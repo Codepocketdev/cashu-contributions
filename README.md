@@ -6,7 +6,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 |---|---|
 | PRs reviewed or commented on | 46 |
 | Of those, merged | 27 |
-| PRs authored | 11 |
+| PRs authored | 12 |
 | Authored PRs merged | 2 |
 | Commits landed through maintainers | 1 |
 
@@ -14,7 +14,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | PR | Repo | Author | Status |
 |---|---|---|---|
-| [#3088](https://github.com/cashubtc/cdk/pull/3088) fix(cashu): reject duplicate NUT-26 transport targets | cdk | @Muneerali199 | open |
+| [#3088](https://github.com/cashubtc/cdk/pull/3088) fix(cashu): reject duplicate NUT-26 transport targets | cdk | @Muneerali199 | closed |
 | [#3074](https://github.com/cashubtc/cdk/pull/3074) [Backport v0.18.x] fix(wallet): keep stored proof state when restoring | cdk | @thesimplekid | merged |
 | [#3071](https://github.com/cashubtc/cdk/pull/3071) feat(ffi): edit parsed NUT-18 payment requests | cdk | @bansalayush247 | open |
 | [#3070](https://github.com/cashubtc/cdk/pull/3070) feat(ffi)!: support custom and BOLT12 subscription updates | cdk | @bansalayush247 | open |
@@ -68,6 +68,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 | [#2991](https://github.com/cashubtc/cdk/pull/2991) fix(cdk-sqlite): open the database location that was named | cdk | open |
 | [#2915](https://github.com/cashubtc/cdk/pull/2915) test(wallet): cover HTLC receive preimage paths | cdk | open |
 | [#2145](https://github.com/cashubtc/cdk/pull/2145) feat: add cdk-bark payment backend for Ark/bark | cdk | closed |
+| [#1286](https://github.com/cashubtc/cashu-ts/pull/1286) test(wallet): cover a proofs-only transaction that settles to change | cashu-ts | closed |
 | [#997](https://github.com/cashubtc/nutshell/pull/997) fix: add ORDER BY id to blind signatures and blinded messages melt queries | nutshell | closed |
 | [#996](https://github.com/cashubtc/nutshell/pull/996) fix: update .env.example to reflect rate limiting enabled by default | nutshell | merged |
 | [#524](https://github.com/cashubtc/cashu.me/pull/524) feat: add import backup button to welcome screen | cashu.me | open |
