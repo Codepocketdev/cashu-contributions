@@ -4,7 +4,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | | Count |
 |---|---|
-| PRs reviewed or commented on | 48 |
+| PRs reviewed or commented on | 49 |
 | Of those, merged | 27 |
 | PRs authored | 12 |
 | Authored PRs merged | 2 |
@@ -14,6 +14,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | PR | Repo | Author | Status |
 |---|---|---|---|
+| [#3141](https://github.com/cashubtc/cdk/pull/3141) fix(wallet): fetch keys missing from the database when loading mint metadata | cdk | @wavebyrd | closed |
 | [#3115](https://github.com/cashubtc/cdk/pull/3115) fix(cashu): ignore unknown fields in mint and melt method options | cdk | @thesimplekid | open |
 | [#3106](https://github.com/cashubtc/cdk/pull/3106) fix(wallet): avoid stranding reserved proofs when swap prepare fails | cdk | @Kelbie | open |
 | [#3088](https://github.com/cashubtc/cdk/pull/3088) fix(cashu): reject duplicate NUT-26 transport targets | cdk | @Muneerali199 | closed |
