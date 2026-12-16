@@ -4,8 +4,8 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | | Count |
 |---|---|
-| PRs reviewed or commented on | 49 |
-| Of those, merged | 28 |
+| PRs reviewed or commented on | 50 |
+| Of those, merged | 29 |
 | PRs authored | 12 |
 | Authored PRs merged | 2 |
 | Commits landed through maintainers | 1 |
@@ -14,9 +14,10 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | PR | Repo | Author | Status |
 |---|---|---|---|
+| [#3153](https://github.com/cashubtc/cdk/pull/3153) fix(wallet): consider fees when selecting equivalent inactive proofs | cdk | @comwanga | open |
 | [#3141](https://github.com/cashubtc/cdk/pull/3141) fix(wallet): fetch keys missing from the database when loading mint metadata | cdk | @wavebyrd | closed |
 | [#3115](https://github.com/cashubtc/cdk/pull/3115) fix(cashu): ignore unknown fields in mint and melt method options | cdk | @thesimplekid | merged |
-| [#3106](https://github.com/cashubtc/cdk/pull/3106) fix(wallet): avoid stranding reserved proofs when swap prepare fails | cdk | @Kelbie | open |
+| [#3106](https://github.com/cashubtc/cdk/pull/3106) fix(wallet): avoid stranding reserved proofs when swap prepare fails | cdk | @Kelbie | merged |
 | [#3088](https://github.com/cashubtc/cdk/pull/3088) fix(cashu): reject duplicate NUT-26 transport targets | cdk | @Muneerali199 | closed |
 | [#3074](https://github.com/cashubtc/cdk/pull/3074) [Backport v0.18.x] fix(wallet): keep stored proof state when restoring | cdk | @thesimplekid | merged |
 | [#3071](https://github.com/cashubtc/cdk/pull/3071) feat(ffi): edit parsed NUT-18 payment requests | cdk | @bansalayush247 | open |
@@ -59,7 +60,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 | [#2649](https://github.com/cashubtc/cdk/pull/2649) feat(cashu): transcript container types carry their section in the high nibble | cdk | @robwoodgate | closed |
 | [#2641](https://github.com/cashubtc/cdk/pull/2641) Allow HTLC refunds with signature-only witnesses | cdk | @Arthur031221 | merged |
 | [#2639](https://github.com/cashubtc/cdk/pull/2639) fix: return persisted wallet quote state after status checks | cdk | @asmogo | merged |
-| [#2589](https://github.com/cashubtc/cdk/pull/2589) feat(mint-rpc): expose issued and redeemed totals by unit and keyset | cdk | @j-kon | open |
+| [#2589](https://github.com/cashubtc/cdk/pull/2589) feat(mint-rpc): expose issued and redeemed totals by unit and keyset | cdk | @j-kon | closed |
 | [#2530](https://github.com/cashubtc/cdk/pull/2530) Deliver NUT-18 payments over the configured transport | cdk | @crodas | merged |
 | [#2499](https://github.com/cashubtc/cdk/pull/2499) fix(wallet): preserve exact recipient amounts after redemption fees | cdk | @thesimplekid | open |
 | [#1183](https://github.com/cashubtc/nutshell/pull/1183) feat: add NUT-XX transactions | nutshell | @robwoodgate | closed |
