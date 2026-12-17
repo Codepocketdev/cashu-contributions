@@ -22,7 +22,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 | [#3074](https://github.com/cashubtc/cdk/pull/3074) [Backport v0.18.x] fix(wallet): keep stored proof state when restoring | cdk | @thesimplekid | merged |
 | [#3071](https://github.com/cashubtc/cdk/pull/3071) feat(ffi): edit parsed NUT-18 payment requests | cdk | @bansalayush247 | open |
 | [#3070](https://github.com/cashubtc/cdk/pull/3070) feat(ffi)!: support custom and BOLT12 subscription updates | cdk | @bansalayush247 | open |
-| [#3002](https://github.com/cashubtc/cdk/pull/3002) feat(mint): advertise the NUT-06 demo flag and method network | cdk | @robwoodgate | open |
+| [#3002](https://github.com/cashubtc/cdk/pull/3002) feat(mint): advertise the NUT-06 demo flag and method network | cdk | @robwoodgate | closed |
 | [#2995](https://github.com/cashubtc/cdk/pull/2995) [Backport v0.18.x] fix(cashu): reject duplicate spending condition tags | cdk | @cdk-bot | merged |
 | [#2988](https://github.com/cashubtc/cdk/pull/2988) fix(mint): keep the subscription backfill when a quote check fails | cdk | @amartya1523 | open |
 | [#2987](https://github.com/cashubtc/cdk/pull/2987) fix(cashu): accept a null input_fee_ppk on a keyset | cdk | @amartya1523 | merged |
