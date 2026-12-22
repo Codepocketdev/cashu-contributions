@@ -4,8 +4,8 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | | Count |
 |---|---|
-| PRs reviewed or commented on | 50 |
-| Of those, merged | 29 |
+| PRs reviewed or commented on | 51 |
+| Of those, merged | 30 |
 | PRs authored | 12 |
 | Authored PRs merged | 2 |
 | Commits landed through maintainers | 1 |
@@ -14,6 +14,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | PR | Repo | Author | Status |
 |---|---|---|---|
+| [#3198](https://github.com/cashubtc/cdk/pull/3198) fix(cdk-cli): claim paid quotes in mint-pending | cdk | @comwanga | open |
 | [#3153](https://github.com/cashubtc/cdk/pull/3153) fix(wallet): consider fees when selecting equivalent inactive proofs | cdk | @comwanga | open |
 | [#3141](https://github.com/cashubtc/cdk/pull/3141) fix(wallet): fetch keys missing from the database when loading mint metadata | cdk | @wavebyrd | closed |
 | [#3115](https://github.com/cashubtc/cdk/pull/3115) fix(cashu): ignore unknown fields in mint and melt method options | cdk | @thesimplekid | merged |
@@ -53,7 +54,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 | [#2753](https://github.com/cashubtc/cdk/pull/2753) fix(wallet): unblind melt change with the blanks' keyset | cdk | @robwoodgate | merged |
 | [#2721](https://github.com/cashubtc/cdk/pull/2721) fix(wallet): parse concrete BIP353 URIs without LNURL resolution | cdk | @asmogo | open |
 | [#2699](https://github.com/cashubtc/cdk/pull/2699) fix(mint-rpc): prevent mint quote over-credit on force-paid | cdk | @comwanga | closed |
-| [#2696](https://github.com/cashubtc/cdk/pull/2696) feat(wallet): add resumable seed recovery | cdk | @a1denvalu3 | open |
+| [#2696](https://github.com/cashubtc/cdk/pull/2696) feat(wallet): add resumable seed recovery | cdk | @a1denvalu3 | merged |
 | [#2683](https://github.com/cashubtc/cdk/pull/2683) refactor(wallet)!: remove the shared wallet trait | cdk | @thesimplekid | merged |
 | [#2681](https://github.com/cashubtc/cdk/pull/2681) test: document and verify melt disable behavior contract | cdk | @MrishoLukamba | closed |
 | [#2674](https://github.com/cashubtc/cdk/pull/2674) test(cashu): carry the NUT-13 v3 seed as 64 bytes | cdk | @robwoodgate | merged |
@@ -69,7 +70,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | PR | Repo | Status |
 |---|---|---|
-| [#2991](https://github.com/cashubtc/cdk/pull/2991) fix(cdk-sqlite): open the database location that was named | cdk | open |
+| [#2991](https://github.com/cashubtc/cdk/pull/2991) fix(cdk-sqlite): open the database location that was named | cdk | closed |
 | [#2915](https://github.com/cashubtc/cdk/pull/2915) test(wallet): cover HTLC receive preimage paths | cdk | open |
 | [#2145](https://github.com/cashubtc/cdk/pull/2145) feat: add cdk-bark payment backend for Ark/bark | cdk | closed |
 | [#1286](https://github.com/cashubtc/cashu-ts/pull/1286) test(wallet): cover a proofs-only transaction that settles to change | cashu-ts | closed |
