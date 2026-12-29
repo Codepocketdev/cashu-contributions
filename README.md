@@ -45,11 +45,11 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 | [#2874](https://github.com/cashubtc/cdk/pull/2874) fix(cln): settle a failed xpay once no part can still pay | cdk | @macterra | open |
 | [#2841](https://github.com/cashubtc/cdk/pull/2841) fix(wallet): release batch mint quotes when prepare fails | cdk | @amartya1523 | merged |
 | [#2822](https://github.com/cashubtc/cdk/pull/2822) fix(wallet): keep stored proofs when a receive is compensated | cdk | @amartya1523 | open |
-| [#2821](https://github.com/cashubtc/cdk/pull/2821) fix(wallet): scope active and pending melt quotes to the wallet's mint | cdk | @amartya1523 | open |
+| [#2821](https://github.com/cashubtc/cdk/pull/2821) fix(wallet): scope active and pending melt quotes to the wallet's mint | cdk | @amartya1523 | closed |
 | [#2800](https://github.com/cashubtc/cdk/pull/2800) Skip expired keysets when listing proofs and picking outputs | cdk | @crodas | closed |
 | [#2786](https://github.com/cashubtc/cdk/pull/2786) fix(mint): reject reused outputs with 11003 on swap, mint and melt | cdk | @amartya1523 | merged |
 | [#2785](https://github.com/cashubtc/cdk/pull/2785) fix(wallet): select swap send proofs by the denominations actually requested | cdk | @amartya1523 | merged |
-| [#2765](https://github.com/cashubtc/cdk/pull/2765) fix(ffi): expose canonical normalized MintUrl | cdk | @j-kon | open |
+| [#2765](https://github.com/cashubtc/cdk/pull/2765) fix(ffi): expose canonical normalized MintUrl | cdk | @j-kon | closed |
 | [#2764](https://github.com/cashubtc/cdk/pull/2764) fix(wallet): correct receive recovery accounting | cdk | @comwanga | closed |
 | [#2761](https://github.com/cashubtc/cdk/pull/2761) fix(sql): harden transaction cleanup | cdk | @thesimplekid | merged |
 | [#2753](https://github.com/cashubtc/cdk/pull/2753) fix(wallet): unblind melt change with the blanks' keyset | cdk | @robwoodgate | merged |
@@ -64,7 +64,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 | [#2639](https://github.com/cashubtc/cdk/pull/2639) fix: return persisted wallet quote state after status checks | cdk | @asmogo | merged |
 | [#2589](https://github.com/cashubtc/cdk/pull/2589) feat(mint-rpc): expose issued and redeemed totals by unit and keyset | cdk | @j-kon | closed |
 | [#2530](https://github.com/cashubtc/cdk/pull/2530) Deliver NUT-18 payments over the configured transport | cdk | @crodas | merged |
-| [#2499](https://github.com/cashubtc/cdk/pull/2499) fix(wallet): preserve exact recipient amounts after redemption fees | cdk | @thesimplekid | open |
+| [#2499](https://github.com/cashubtc/cdk/pull/2499) fix(wallet): preserve exact recipient amounts after redemption fees | cdk | @thesimplekid | closed |
 | [#1183](https://github.com/cashubtc/nutshell/pull/1183) feat: add NUT-XX transactions | nutshell | @robwoodgate | closed |
 
 ## Authored
