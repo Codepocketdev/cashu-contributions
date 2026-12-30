@@ -4,7 +4,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | | Count |
 |---|---|
-| PRs reviewed or commented on | 52 |
+| PRs reviewed or commented on | 53 |
 | Of those, merged | 30 |
 | PRs authored | 12 |
 | Authored PRs merged | 2 |
@@ -14,6 +14,7 @@ Reviews and pull requests by [@Codepocketdev](https://github.com/Codepocketdev) 
 
 | PR | Repo | Author | Status |
 |---|---|---|---|
+| [#3264](https://github.com/cashubtc/cdk/pull/3264) fix(wallet): match sync_proofs_state responses by Y | cdk | @thesimplekid | open |
 | [#3248](https://github.com/cashubtc/cdk/pull/3248) fix(mint): let bolt11 quotes mint what was credited | cdk | @Hussman256 | open |
 | [#3198](https://github.com/cashubtc/cdk/pull/3198) fix(cdk-cli): claim paid quotes in mint-pending | cdk | @comwanga | open |
 | [#3153](https://github.com/cashubtc/cdk/pull/3153) fix(wallet): consider fees when selecting equivalent inactive proofs | cdk | @comwanga | open |
